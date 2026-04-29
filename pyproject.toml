@@ -1,0 +1,17 @@
+[project]
+name = "cpp-auto-grader"
+version = "0.1.0"
+description = "A local C++ assignment auto-grader with tests, similarity checks, and review-risk reporting."
+requires-python = ">=3.10"
+readme = "README.md"
+authors = [{ name = "Course Staff" }]
+dependencies = []
+
+[project.scripts]
+cpp-grader = "cpp_grader.cli:main"
+cpp-grader-gui = "cpp_grader.gui:main"
+cpp-grader-web = "cpp_grader.web:main"
+
+[project.optional-dependencies]
+gui = ["tkinterdnd2>=0.4.2"]
+package = ["pyinstaller>=6.0", "tkinterdnd2>=0.4.2"]

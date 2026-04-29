@@ -1,0 +1,39 @@
+{
+  "assignment": "sum-two-integers",
+  "compiler": "g++",
+  "compile_args": ["-std=c++17", "-O2", "-Wall", "-Wextra"],
+  "time_limit_seconds": 2.0,
+  "compile_timeout_seconds": 20.0,
+  "course_level": "beginner",
+  "similarity": {
+    "enabled": true,
+    "k_gram": 8,
+    "threshold": 0.75
+  },
+  "ai_risk": {
+    "enabled": true
+  },
+  "tests": [
+    {
+      "name": "positive numbers",
+      "input": "1 2\n",
+      "expected": "3\n",
+      "points": 40,
+      "compare": "trim"
+    },
+    {
+      "name": "negative number",
+      "input": "-5 8\n",
+      "expected": "3\n",
+      "points": 30,
+      "compare": "trim"
+    },
+    {
+      "name": "large numbers",
+      "input": "100000 200000\n",
+      "expected": "300000\n",
+      "points": 30,
+      "compare": "trim"
+    }
+  ]
+}

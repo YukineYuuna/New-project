@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+tmp*/
+
+reports/
+web_reports/
+build/
+dist/
+*.spec
+*.exe
+*.out
+*.o
